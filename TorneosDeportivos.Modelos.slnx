@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TorneosDeportivos.API/TorneosDeportivos.API.csproj" />
+  <Project Path="TorneosDeportivos.Modelos/TorneosDeportivos.Modelos.csproj" />
+</Solution>
